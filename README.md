@@ -1,16 +1,16 @@
 # GitHub Practical Test
 
 ## Full Name
-Your Name
+Ayush Jaiswal
 
 ## URN Number
-Your URN
+E25B032631
 
 ## Semester
-Your Semester
+3rd sem
 
 ## Section
-Your Section
+'A'
 
 ## Subject
 Git and GitHub
